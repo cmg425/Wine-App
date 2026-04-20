@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wine Classifier</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+    }
+    button {
+      padding: 10px 16px;
+      cursor: pointer;
+    }
+    #result {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Wine Classifier</h1>
+  <p>Enter the feature values below:</p>
+
+  <label>Alcohol</label>
+  <input id="alcohol" type="number" step="any" />
+
+  <label>Malic Acid</label>
+  <input id="malic_acid" type="number" step="any" />
+
+  <label>Ash</label>
+  <input id="ash" type="number" step="any" />
+
+  <label>Alcalinity of Ash</label>
+  <input id="alcalinity_of_ash" type="number" step="any" />
+
+  <label>Magnesium</label>
+  <input id="magnesium" type="number" step="any" />
+
+  <label>Flavanoids</label>
+  <input id="flavanoids" type="number" step="any" />
+
+  <button onclick="predict()">Predict</button>
+
+  <div id="result"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
